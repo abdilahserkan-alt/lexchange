@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>LEXCHANGE — The Word Stock Exchange</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070d0a;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+  }
+  #wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+  }
+  canvas {
+    display: block;
+    background: #070d0a;
+    image-rendering: auto;
+  }
+  #announcer {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="LEXCHANGE — The Word Stock Exchange"></canvas>
+</div>
+<div id="announcer" aria-live="polite"></div>
+<script>
+  // Scale the 1280x720 logical canvas to fit the window, like the kit starter does.
+  const canvas = document.getElementById('game');
+  function fit() {
+    const scale = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+    canvas.style.width = Math.floor(1280 * scale) + 'px';
+    canvas.style.height = Math.floor(720 * scale) + 'px';
+  }
+  window.addEventListener('resize', fit);
+  fit();
+</script>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
