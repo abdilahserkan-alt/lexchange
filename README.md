@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01.svg)](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01)
+![rank](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/abdilahserkan-alt/lexchange/rank.svg)
+![reward](https://make.fun/badge/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01/abdilahserkan-alt/lexchange/reward.svg)
+
+Built for the [make.fun Word Game bounty](https://make.fun/bounty/u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01).
+
 # LEXCHANGE — The Word Stock Exchange
 
 Letters are stocks. Words are the product. Buy low, spell smart, sell high.
